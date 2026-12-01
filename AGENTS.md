@@ -2,7 +2,7 @@
 
 Instruções para agentes de IA (Cursor, Codex, Copilot e outros) neste repositório.
 
-As regras, convenções e o fluxo de trabalho estão em **[CLAUDE.md](CLAUDE.md)**. Leia esse arquivo inteiro antes de qualquer alteração.
+As regras, convenções e o fluxo de trabalho estão em **[HARNESS.md](HARNESS.md)**. Leia esse arquivo inteiro antes de qualquer alteração.
 O que construir está em [docs/concepcao.md](docs/concepcao.md); a etapa atual, em [docs/roadmap.md](docs/roadmap.md).
 
 Resumo do que nunca fazer: executar SQL ou alterar o Supabase; colocar `service_role` ou segredos no frontend/GitHub;

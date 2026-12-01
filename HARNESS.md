@@ -1,8 +1,10 @@
-# CLAUDE.md — como trabalhar neste repositório
+# HARNESS — como trabalhar neste repositório
 
-> Regras para o agente de IA **e** para as pessoas. O Claude Code carrega este arquivo sozinho em toda sessão.
+> **Harness** = regras, convenções e fluxo de trabalho para o agente de IA **e** para as pessoas.
+> O Claude Code só carrega sozinho um arquivo chamado `CLAUDE.md`; por isso o [CLAUDE.md](CLAUDE.md) apenas importa este arquivo (`@HARNESS.md`).
+> **Edite sempre este arquivo**, nunca os atalhos `CLAUDE.md` e `AGENTS.md`.
 > Outras ferramentas (Cursor, Codex, Copilot) chegam aqui pelo [AGENTS.md](AGENTS.md).
-> **O quê** construir: [docs/concepcao.md](docs/concepcao.md) + os prompts em `PROMPT_1_*.md` e `PROMPT_2_*.md`.
+> **O quê** construir: [docs/concepcao.md](docs/concepcao.md) + os prompts do professor em [specs/](specs/) (`PROMPT_1_*`: regras de negócio; `PROMPT_2_*`: stack e forma de trabalho).
 > **Em que etapa estamos:** [docs/roadmap.md](docs/roadmap.md). **Histórico:** [docs/relatorios/](docs/relatorios/README.md).
 
 ## Projeto em uma linha
@@ -45,12 +47,12 @@ O agente propõe, explica e pergunta; nunca decide regra de negócio sozinho.
 ## Estrutura do repositório
 ```
 APP_ESCOLA_GP1/
-├── CLAUDE.md  AGENTS.md  README.md  .gitignore
-├── PROMPT_1_*.md  PROMPT_2_*.md   ← especificação original do professor
+├── HARNESS.md  ← estas regras · CLAUDE.md e AGENTS.md = atalhos para as IAs · README.md · .gitignore · .gitattributes
 ├── docs/       concepcao, roadmap, decisoes, pendencias, relatorios/  (+ design.md, seguranca.md e roteiro de testes depois)
-├── specs/      (etapa 0.3) permissões, telas e rotas
-├── database/   (SEG) schema.sql comentado + seed fictício
-├── frontend/   (SEG) React + Vite → src/{components,pages,contexts,services,routes}, App.jsx, main.jsx
+├── specs/      PROMPT_1 e PROMPT_2 (especificação do professor), permissoes.md (RLS), telas-e-rotas.md, arquitetura.md
+├── database/   (SEG) schema.sql comentado + seed fictício + edge-functions/criar-usuario/
+├── frontend/   React + Vite (etapa 1.2) → src/{components,pages,contexts,services,routes}, App.jsx, main.jsx
+│               comandos: `npm run dev` · `npm run build` · `npm run lint` (Oxlint)
 └── estrutura_legado/  ← consulta, fora do Git
 ```
 

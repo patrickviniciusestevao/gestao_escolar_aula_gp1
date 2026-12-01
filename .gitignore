@@ -1,6 +1,10 @@
 # Dependências e build
 node_modules/
 dist/
+dist-ssr/
+
+# Vercel (pasta local criada pela CLI)
+.vercel/
 
 # Variáveis de ambiente (nunca versionar chaves)
 .env

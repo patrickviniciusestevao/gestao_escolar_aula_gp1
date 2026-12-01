@@ -1,7 +1,7 @@
 # Roadmap — etapas
 
 > **Cada linha é um prompt.** Etapas pequenas: rápidas de gerar, fáceis de revisar e de corrigir.
-> Uma etapa por vez, com o "OK" do professor entre elas ([CLAUDE.md](../CLAUDE.md), regras 1 e 2). Histórico: [relatorios/](relatorios/README.md).
+> Uma etapa por vez, com o "OK" do professor entre elas ([HARNESS.md](../HARNESS.md), regras 1 e 2). Histórico: [relatorios/](relatorios/README.md).
 
 Legenda: ✅ Validada · ☑️ Concluída — aguardando validação · ⏳ Planejada · 🔒 Bloqueada por pendência
 Quem faz: **IA** = agente · **Prof.** = ação do professor (painel Supabase, GitHub, Vercel, executar SQL)
@@ -19,14 +19,14 @@ Etapa que crescer demais é dividida em `x.ya` / `x.yb`.
 |---|---|---|---|---|
 | 0.1 | Visão, funcionalidades e modelo de dados (itens 1–3 do PROMPT 1) | IA | ✅ | R-000 |
 | 0.2 | Análise do legado; estrutura de trabalho (CLAUDE.md, relatórios, roadmap, decisões, pendências); Git local ligado ao GitHub | IA | ✅ | R-001 |
-| 0.3 | Itens 4–6 do PROMPT 1: matriz de permissões (RLS), telas e rotas, pastas `specs/`, `database/`, `frontend/` | IA | ⏳ | — |
+| 0.3 | Itens 4–6 do PROMPT 1: matriz de permissões (RLS), telas e rotas, pastas `specs/`, `database/`, `frontend/` | IA | ✅ (P6–P8 seguem abertas) | R-002 |
 
 ## Fase 1 — [SEG] Fundação, autenticação, cadastros e frequência básica
 
 | # | Etapa | Quem | Histórias | Status | Relatório |
 |---|---|---|---|---|---|
 | 1.1 | Primeiro commit e push para o GitHub (docs + harness) | IA + Prof. | — | ✅ antecipada (feita junto com 0.1–0.2) | R-002 |
-| 1.2 | Criar `frontend/` (Vite + React JS), instalar dependências, Tailwind v4, pastas `src/` | IA | — | ⏳ | |
+| 1.2 | Criar `frontend/` (Vite + React JS), instalar dependências, Tailwind v4, pastas `src/`; estrutura da raiz no padrão do GP2 | IA | — | ✅ | R-003 |
 | 1.3 | Criar projeto no Supabase, desativar confirmação de e-mail, preencher `frontend/.env` | Prof. (guiado) | — | ⏳ | |
 | 1.4 | `database/schema.sql` comentado: tabelas, constraints, trigger de `profiles`, `is_admin()`, RLS | IA → Prof. executa | H01–H09 | ⏳ | |
 | 1.5 | Seed fictício (turmas, disciplinas, contas de teste) e promoção do primeiro admin | IA → Prof. executa | — | ⏳ | |

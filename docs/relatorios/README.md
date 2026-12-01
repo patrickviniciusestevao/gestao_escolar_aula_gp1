@@ -10,8 +10,10 @@ o que ficou pendente e o que o professor precisa fazer. Também serve de materia
 
 | ID | Data | Etapa | Título | Commit |
 |---|---|---|---|---|
-| [R-000](R-000_2026-11-30_concepcao-visao-funcionalidades-modelo.md) | 2026-11-30 | 0.1 | Concepção: visão, funcionalidades e modelo de dados | — |
-| [R-001](R-001_2026-11-30_analise-do-legado-e-estrutura-de-trabalho.md) | 2026-11-30 | 0.2 | Análise do legado e estrutura de trabalho (relatórios, roadmap, regras) | — |
+| [R-000](R-000_2026-11-30_concepcao-visao-funcionalidades-modelo.md) | 2026-11-30 | 0.1 | Concepção: visão, funcionalidades e modelo de dados | `c51d716` |
+| [R-001](R-001_2026-11-30_analise-do-legado-e-estrutura-de-trabalho.md) | 2026-11-30 | 0.2 | Análise do legado e estrutura de trabalho (relatórios, roadmap, regras) | `c51d716` |
+| [R-002](R-002_2026-11-30_permissoes-telas-rotas-arquitetura.md) | 2026-11-30 | 0.3 (+1.1) | Primeiro push; permissões (RLS), telas e rotas, arquitetura | sugerido |
+| [R-003](R-003_2026-11-30_frontend-vite-e-estrutura-padrao-gp2.md) | 2026-11-30 | 1.2 | Frontend instalado (Vite + React) e estrutura no padrão do GP2 | sugerido |
 
 ## Modelo
 
